@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Real Estate Dashboard</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+<div class="container">
+
+<h1>🏠 Real Estate Analyzer</h1>
+
+<div class="grid">
+
+<div class="card">
+<h2>Add Property</h2>
+<input id="location" placeholder="Location">
+<input id="price" type="number" placeholder="Price">
+<input id="size" type="number" placeholder="Size">
+<input id="bhk" type="number" placeholder="BHK">
+<button onclick="addProperty()">Add</button>
+</div>
+
+<div class="card">
+<h2>Search</h2>
+<input id="filterLocation" placeholder="Search">
+<button onclick="filterProperties()">Search</button>
+</div>
+
+<div class="card">
+<h2>Prediction</h2>
+<input id="predictSize" type="number" placeholder="Size">
+<input id="predictBhk" type="number" placeholder="BHK">
+<button onclick="predictPrice()">Predict</button>
+<h3 id="result"></h3>
+</div>
+
+<div class="card">
+<h2>ROI Calculator</h2>
+<input id="roiPrice" type="number" placeholder="Property Price">
+<input id="roiRent" type="number" placeholder="Monthly Rent">
+<button onclick="calculateROI()">Calculate</button>
+<h3 id="roiResult"></h3>
+</div>
+
+</div>
+
+
+<div class="card full">
+<h2>Market Chart</h2>
+<canvas id="priceChart"></canvas>
+</div>
+
+
+<div class="card full">
+<h2>Properties</h2>
+<ul id="propertyList"></ul>
+</div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
